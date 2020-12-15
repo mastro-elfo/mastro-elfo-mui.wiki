@@ -56,7 +56,7 @@
 * [[evaluate]]
 * [[markdown-renderers]]
 * [[pluralize]]
-* [reduceSearchParams]]
+* [[reduceSearchParams]]
 * [[shorten]]
 * [[storage]]
 * [[unique]]
