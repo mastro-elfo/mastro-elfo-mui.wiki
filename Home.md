@@ -8,6 +8,10 @@ or
 
 `npm i mastro-elfo-mui`
 
+# Documentation
+
+[[Modules|Modules]]
+
 # Getting started
 
 The start point of this library is then `AppContainer` component. This is not required, but gives the app some basic configuration.
