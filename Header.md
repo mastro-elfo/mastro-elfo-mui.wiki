@@ -1,27 +1,29 @@
-# Header
+Create an header using [`AppBar`](https://material-ui.com/api/app-bar/) and [`Toolbar`](https://material-ui.com/api/toolbar/) components.
 
-Create an header using [AppBar](https://material-ui.com/api/app-bar/) and [Toolbar](https://material-ui.com/api/toolbar/) components.
+The main title is displayed using a [[`GrowTypography`]] component.
 
-The main title is displayed using a [[GrowTypography]] component.
+# Properties
 
-## Properties
+## `children`
 
-### `children`
+The content of the main `GrowTypography` component.
 
-The content of the [Typography](https://material-ui.com/api/typography/) component.
+## `LeftAction`
 
-### `LeftAction`
+A single component displayed on the left of the `GrowTypography` component.
 
-A single component displayed on the left of the [Typography](https://material-ui.com/api/typography/) component.
+## `RightActions`
 
-### `RightActions`
+One or more components displayed on the right of the `GrowTypography` component.
 
-One or more components displayed on the right of the [Typography](https://material-ui.com/api/typography/) component.
+## `TitleProps`
 
-### `TitleProps`
+Properties for the `GrowTypography` component.
 
-Properties for the [Typography](https://material-ui.com/api/typography/) component.
+## `ToolbarProps`
 
-### `ToolbarProps`
+Properties for the `Toolbar` component.
 
-Properties for the [Toolbar](https://material-ui.com/api/toolbar/) component.
+# See also
+
+* [Typography](https://material-ui.com/api/typography/)
