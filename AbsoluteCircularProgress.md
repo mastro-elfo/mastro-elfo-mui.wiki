@@ -1,3 +1,3 @@
 # AbsoluteCircularProgress
 
-A [`CircularProgress`](https://material-ui.com/components/progress/) styled with `absolute` position.
+A [`CircularProgress`](https://material-ui.com/components/progress/#circular) styled with `absolute` position.
