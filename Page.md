@@ -1,29 +1,29 @@
-# Page
-
 A `Page` has 4 entry points: _header_, _content_, _footer_ and _print_.
 
-_header_, _content_ and _footer_ are inside a [[MediaScreen]] component, that is they're not printed. Also a [Paper](https://material-ui.com/components/paper/) is used to reflect the global theme (light or dark).
+_header_, _content_ and _footer_ are inside a [[`MediaScreen`]] component, that is they're not printed. Also a [Paper](https://material-ui.com/components/paper/) is used to reflect the global theme (light or dark).
 
-_print_ is inside a [[MediaPrint]] component, that is it's only displayed when printed.
+_print_ is inside a [[`MediaPrint`]] component, that is it's only displayed when printed.
 
-## Properties
+# Properties
 
-### `content = null`
+## `content = null`
 
-### `footer = null`
+## `footer = null`
 
-### `header = null`
+## `header = null`
 
-### `print = null`
+## `print = null`
 
-### `topFab = true`
+## `topFab = true`
 
-If `true` a _back to top_ [Fab](https://material-ui.com/components/floating-action-button/ "Floating Action Button") button is displayed when page is scrolled.
+If `true` a [[`TopFab`]] component is displayed.
 
-See also [[TopFab]].
+## `PaperProps = {}`
 
-### `PaperProps = {}`
+## `TopFabProps = {}`
 
-### `TopFabProps = {}`
+Properties for the [[`TopFab`]] button.
 
-Properties for the [[TopFab]] button.
+# See also
+
+* [Fab](https://material-ui.com/components/floating-action-button/ "Floating Action Button")
