@@ -1,6 +1,6 @@
-Create an header using [`AppBar`](https://material-ui.com/api/app-bar/) and [`Toolbar`](https://material-ui.com/api/toolbar/) components.
+Create an header using [AppBar](https://material-ui.com/api/app-bar/) and [Toolbar](https://material-ui.com/api/toolbar/) components.
 
-The main title is displayed using a [[`GrowTypography`]] component.
+The main title is displayed using a [[GrowTypography]] component.
 
 # Properties
 
