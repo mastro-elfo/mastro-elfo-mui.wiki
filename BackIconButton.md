@@ -1,4 +1,4 @@
-An [`IconButton`](https://material-ui.com/components/buttons/#icon-buttons) with an `ArrowBack` icon. By default `onClick` calls `go(-1)`.
+An [IconButton](https://material-ui.com/components/buttons/#icon-buttons) with an [ArrowBack](https://material-ui.com/components/material-icons/) icon. By default `onClick` calls `go(-1)`.
 
 # Properties
 
