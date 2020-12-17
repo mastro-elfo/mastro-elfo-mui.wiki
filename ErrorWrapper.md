@@ -1,7 +1,5 @@
-# ErrorWrapper
+# Properties
 
-## Properties
-
-### `header`
+## `header`
 
 The header used in the [[Header]] component.
