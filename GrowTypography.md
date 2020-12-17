@@ -1,1 +1,1 @@
-A [Typography](https://material-ui.com/api/typography/) component styled with `flexGros = 1`.
+A [Typography](https://material-ui.com/api/typography/) component styled with `flexGrow = 1`.
