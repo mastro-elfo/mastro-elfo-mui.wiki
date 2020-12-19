@@ -7,10 +7,15 @@ _print_ is inside a [[MediaPrint]] component, that is it's only displayed when p
 # Example
 
 ```js
-<Page
-  header={<Header>Page Title</Header>}
-  content={<Content>Content of the page</Content>}
-  />
+import {Content, Header} from "mastro-elfo-mui";
+export default SomePage(){
+  return (
+    <Page
+      header={<Header>Page Title</Header>}
+      content={<Content>Content of the page</Content>}
+    />
+  );
+}
 ```
 
 # Properties
