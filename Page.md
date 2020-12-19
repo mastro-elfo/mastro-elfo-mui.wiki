@@ -4,6 +4,15 @@ _header_, _content_ and _footer_ are inside a [[MediaScreen]] component, that is
 
 _print_ is inside a [[MediaPrint]] component, that is it's only displayed when printed.
 
+# Example
+
+```js
+<Page
+  header={<Header>Page Title</Header>}
+  content={<Content>Content of the page</Content>}
+  />
+```
+
 # Properties
 
 ## `content = null`
