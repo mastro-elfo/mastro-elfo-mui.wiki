@@ -40,5 +40,6 @@ Properties for the [[TopFab]] button.
 
 # See also
 
+* [[create-page]]
 * [Fab](https://material-ui.com/components/floating-action-button/ "Floating Action Button")
 * [Paper](https://material-ui.com/components/paper/)
