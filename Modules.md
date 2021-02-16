@@ -54,6 +54,7 @@
 # Utilities
 
 * [[clean]]
+* [[delay]]
 * [[evaluate]]
 * [[markdown-renderers]]
 * [[pluralize]]
