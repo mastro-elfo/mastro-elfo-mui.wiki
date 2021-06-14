@@ -12,7 +12,7 @@ Applies `subheader` property to `List` component. Renders `header` inside `ListS
 
 ### `items = []`
 
-List of items inside this list.
+List of items inside this list. Falsy items are filtered out.
 
 ### `leftFill = false`
 
